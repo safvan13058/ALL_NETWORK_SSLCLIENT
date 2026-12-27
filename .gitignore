@@ -1,0 +1,7 @@
+.pio/
+.pio-core/
+.docs/prompt.md
+secrets.h
+**/secrets.h
+*.pem
+*.key
